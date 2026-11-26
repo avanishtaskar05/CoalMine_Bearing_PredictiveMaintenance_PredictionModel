@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+imblearn
+flaml
+flaml[automl]
+fastapi
+xgboost
+mlflow
+dvc
+lightgbm
+loguru
