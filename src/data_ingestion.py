@@ -5,7 +5,7 @@ def data_ingestion():
     try:
         logger.info("Data Ingestion Started")
         '''
-        * Problem Statement:
+        * Problem Statement: To predict the failure of bearings in coal mine conveyor systems within 7 days based on various sensor readings and operational parameters.
 
         * Independent Columns[X]:'record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
        'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
