@@ -1,4 +1,4 @@
-from sklearn.metrics import classification_report
+'''from sklearn.metrics import classification_report
 from src.logger import logger
 
 def model_evaluate(y_test, y_pred):
@@ -10,3 +10,4 @@ def model_evaluate(y_test, y_pred):
     except Exception as e:
         logger.info(f"Error occurred in model evaluation: {e}")
     raise
+'''

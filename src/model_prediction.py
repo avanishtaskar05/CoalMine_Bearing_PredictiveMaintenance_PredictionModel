@@ -1,4 +1,4 @@
-from flaml import AutoML
+'''from flaml import AutoML
 from src.logger import logger
 
 def mode_predict(automl, X_test_transform):
@@ -11,3 +11,4 @@ def mode_predict(automl, X_test_transform):
     except Exception as e:
         logger.info(f"Error occured in model prediction: {e}")
     raise
+'''
